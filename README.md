@@ -5,11 +5,14 @@ This project predicts loan defaults using ML models (🌲 Random Forest, ⚡ SVC
 ---
 
 **📌 PROJECT OVERVIEW**
+
+
 This project predicts whether a customer will default on a bank loan 💰 based on their personal and financial information. We explore multiple machine learning models, including 🌲 Random Forest, ⚡ Support Vector Classifier (SVC), and 📈 Logistic Regression, to identify which model performs best.
 
 ---
 
 **📂 Dataset**
+
 
 * **Source**: Your dataset (e.g., bankloans.csv) 📄
 * **Number of records**: 1150 records 🔢
@@ -19,6 +22,7 @@ This project predicts whether a customer will default on a bank loan 💰 based 
 ---
 
 **🎯 PROJECT GOALS**
+
 
 * 🔍 Predict loan defaults accurately.
 * ⚖️ Compare multiple machine learning models.
