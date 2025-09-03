@@ -97,7 +97,7 @@ Confusion matrix to visualize correct and incorrect predictions.
 
 
 
-**CONFUSION MATRIX:**
+**HEATMAP:**
 
 <img width="1427" height="813" alt="image" src="https://github.com/user-attachments/assets/b855e384-8874-4b82-8a0a-42454d6e75d3" />
 
